@@ -56,33 +56,3 @@ http://127.0.0.1:5000
 ```bash
 python main.py
 ```
-
-## Где лежат отчёты
-
-- `output/` — основной отчёт и сводный отчёт
-- `output/games/` — отчёты по конкретным партиям
-
-## Публикация на GitHub (шаги)
-
-1. Инициализируй git (если ещё не сделал):
-   ```bash
-   git init
-   ```
-2. Добавь файлы:
-   ```bash
-   git add .
-   git commit -m "Initial commit"
-   ```
-3. Создай репозиторий на GitHub.
-4. Привяжи и запушь:
-   ```bash
-   git remote add origin https://github.com/<user>/<repo>.git
-   git branch -M main
-   git push -u origin main
-   ```
-
-## Важно
-
-- Не коммить `.env` (в репозитории он игнорируется).
-- `node_modules/`, `output/`, логи и кэш также игнорируются.
-
