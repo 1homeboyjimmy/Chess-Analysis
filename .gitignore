@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+chess_analyzer.log
+output/
+node_modules/
+package-lock.json
+stockfish-*.exe
+.idea/
+.vscode/

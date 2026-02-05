@@ -1,0 +1,12 @@
+# Core dependencies
+python-chess>=1.999
+requests>=2.31.0
+pyyaml>=6.0.1
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Web server
+Flask>=3.0.0
+
+# Logging is built-in to Python, no external dependency needed

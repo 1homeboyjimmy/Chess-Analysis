@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "pgn-viewer": "^1.0.53"
+  }
+}
